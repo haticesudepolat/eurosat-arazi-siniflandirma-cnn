@@ -16,7 +16,7 @@ Bu proje, Derin Öğrenme dersi dönem projesi kapsamında **EuroSAT (RGB)** uyd
 
 ## Depo Yapısı
 - `Derin_Ogrenme_EuroSAT_Projesi.ipynb`: Veri analizi, Baseline CNN eğitimi, hata analizi, ResNet18 iyileştirmesi ve Gradio demo kodlarını içeren Colab defteri
-- `resnet18_eurosat_best.pth`: Eğitilmiş en iyi ResNet18 model ağırlıkları
+- `resnet18_eurosat_best.pth`: Eğitilmiş en iyi ResNet18 model ağırlıkları : https://drive.google.com/file/d/18sURvqNzOfztF7nCb4phGTuWQoWI1drG/view?usp=sharing
 - `gorseller/`: Sunumda kullanılan sınıf dağılımı, eğitim grafikleri ve karmaşıklık matrisi (Confusion Matrix) çıktıları
 
 ## Kurulum ve Çalıştırma
